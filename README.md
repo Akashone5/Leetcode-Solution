@@ -391,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [0155-min-stack](https://github.com/Akashone5/Leetcode-Solution/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Akashone5/Leetcode-Solution/tree/master/0225-implement-stack-using-queues) |
 | [0303-range-sum-query-immutable](https://github.com/Akashone5/Leetcode-Solution/tree/master/0303-range-sum-query-immutable) |
+| [0933-number-of-recent-calls](https://github.com/Akashone5/Leetcode-Solution/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Akashone5/Leetcode-Solution/tree/master/1352-product-of-the-last-k-numbers) |
 ## Sorting
 |  |
@@ -657,6 +658,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Akashone5/Leetcode-Solution/tree/master/0225-implement-stack-using-queues) |
+| [0933-number-of-recent-calls](https://github.com/Akashone5/Leetcode-Solution/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Akashone5/Leetcode-Solution/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Depth-First Search
 |  |
@@ -669,5 +671,6 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 ## Data Stream
 |  |
 | ------- |
+| [0933-number-of-recent-calls](https://github.com/Akashone5/Leetcode-Solution/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Akashone5/Leetcode-Solution/tree/master/1352-product-of-the-last-k-numbers) |
 <!---LeetCode Topics End-->
