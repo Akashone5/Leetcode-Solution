@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [2549-count-distinct-numbers-on-board](https://github.com/Akashone5/Leetcode-Solution/tree/master/2549-count-distinct-numbers-on-board) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Akashone5/Leetcode-Solution/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2706-buy-two-chocolates](https://github.com/Akashone5/Leetcode-Solution/tree/master/2706-buy-two-chocolates) |
+| [2762-continuous-subarrays](https://github.com/Akashone5/Leetcode-Solution/tree/master/2762-continuous-subarrays) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Akashone5/Leetcode-Solution/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Akashone5/Leetcode-Solution/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Akashone5/Leetcode-Solution/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -477,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 ## Ordered Set
 |  |
 | ------- |
+| [2762-continuous-subarrays](https://github.com/Akashone5/Leetcode-Solution/tree/master/2762-continuous-subarrays) |
 | [3477-fruits-into-baskets-ii](https://github.com/Akashone5/Leetcode-Solution/tree/master/3477-fruits-into-baskets-ii) |
 ## Heap (Priority Queue)
 |  |
@@ -484,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [0658-find-k-closest-elements](https://github.com/Akashone5/Leetcode-Solution/tree/master/0658-find-k-closest-elements) |
 | [0912-sort-an-array](https://github.com/Akashone5/Leetcode-Solution/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Akashone5/Leetcode-Solution/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2762-continuous-subarrays](https://github.com/Akashone5/Leetcode-Solution/tree/master/2762-continuous-subarrays) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -525,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Akashone5/Leetcode-Solution/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2090-k-radius-subarray-averages](https://github.com/Akashone5/Leetcode-Solution/tree/master/2090-k-radius-subarray-averages) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Akashone5/Leetcode-Solution/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2762-continuous-subarrays](https://github.com/Akashone5/Leetcode-Solution/tree/master/2762-continuous-subarrays) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Akashone5/Leetcode-Solution/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Akashone5/Leetcode-Solution/tree/master/3364-minimum-positive-sum-subarray) |
 ## Stack
@@ -666,6 +670,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [0933-number-of-recent-calls](https://github.com/Akashone5/Leetcode-Solution/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Akashone5/Leetcode-Solution/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Akashone5/Leetcode-Solution/tree/master/2073-time-needed-to-buy-tickets) |
+| [2762-continuous-subarrays](https://github.com/Akashone5/Leetcode-Solution/tree/master/2762-continuous-subarrays) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -679,4 +684,8 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/Akashone5/Leetcode-Solution/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Akashone5/Leetcode-Solution/tree/master/1352-product-of-the-last-k-numbers) |
+## Monotonic Queue
+|  |
+| ------- |
+| [2762-continuous-subarrays](https://github.com/Akashone5/Leetcode-Solution/tree/master/2762-continuous-subarrays) |
 <!---LeetCode Topics End-->
