@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [2185-counting-words-with-a-given-prefix](https://github.com/Akashone5/Leetcode-Solution/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Akashone5/Leetcode-Solution/tree/master/2206-divide-array-into-equal-pairs) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Akashone5/Leetcode-Solution/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/Akashone5/Leetcode-Solution/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Akashone5/Leetcode-Solution/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Akashone5/Leetcode-Solution/tree/master/2549-count-distinct-numbers-on-board) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Akashone5/Leetcode-Solution/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Akashone5/Leetcode-Solution/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Akashone5/Leetcode-Solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Akashone5/Leetcode-Solution/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/Akashone5/Leetcode-Solution/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [3477-fruits-into-baskets-ii](https://github.com/Akashone5/Leetcode-Solution/tree/master/3477-fruits-into-baskets-ii) |
 ## Math
 |  |
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [1352-product-of-the-last-k-numbers](https://github.com/Akashone5/Leetcode-Solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1480-running-sum-of-1d-array](https://github.com/Akashone5/Leetcode-Solution/tree/master/1480-running-sum-of-1d-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Akashone5/Leetcode-Solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/Akashone5/Leetcode-Solution/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Akashone5/Leetcode-Solution/tree/master/3364-minimum-positive-sum-subarray) |
 | [3903-smallest-stable-index-i](https://github.com/Akashone5/Leetcode-Solution/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Akashone5/Leetcode-Solution/tree/master/3904-smallest-stable-index-ii) |
@@ -491,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [0912-sort-an-array](https://github.com/Akashone5/Leetcode-Solution/tree/master/0912-sort-an-array) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Akashone5/Leetcode-Solution/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Akashone5/Leetcode-Solution/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/Akashone5/Leetcode-Solution/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2762-continuous-subarrays](https://github.com/Akashone5/Leetcode-Solution/tree/master/2762-continuous-subarrays) |
 ## Bubble Sort
 |  |
@@ -534,6 +538,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Akashone5/Leetcode-Solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Akashone5/Leetcode-Solution/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2090-k-radius-subarray-averages](https://github.com/Akashone5/Leetcode-Solution/tree/master/2090-k-radius-subarray-averages) |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/Akashone5/Leetcode-Solution/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Akashone5/Leetcode-Solution/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2762-continuous-subarrays](https://github.com/Akashone5/Leetcode-Solution/tree/master/2762-continuous-subarrays) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Akashone5/Leetcode-Solution/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -679,6 +684,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Akashone5/Leetcode-Solution/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Akashone5/Leetcode-Solution/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Akashone5/Leetcode-Solution/tree/master/2073-time-needed-to-buy-tickets) |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/Akashone5/Leetcode-Solution/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2762-continuous-subarrays](https://github.com/Akashone5/Leetcode-Solution/tree/master/2762-continuous-subarrays) |
 ## Depth-First Search
 |  |
@@ -698,6 +704,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Akashone5/Leetcode-Solution/tree/master/0239-sliding-window-maximum) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Akashone5/Leetcode-Solution/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/Akashone5/Leetcode-Solution/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2762-continuous-subarrays](https://github.com/Akashone5/Leetcode-Solution/tree/master/2762-continuous-subarrays) |
 ## Range Minimum/Maximum Query
 |  |
