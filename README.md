@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [0561-array-partition](https://github.com/Akashone5/Leetcode-Solution/tree/master/0561-array-partition) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Akashone5/Leetcode-Solution/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Akashone5/Leetcode-Solution/tree/master/0628-maximum-product-of-three-numbers) |
+| [0641-design-circular-deque](https://github.com/Akashone5/Leetcode-Solution/tree/master/0641-design-circular-deque) |
 | [0643-maximum-average-subarray-i](https://github.com/Akashone5/Leetcode-Solution/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/Akashone5/Leetcode-Solution/tree/master/0658-find-k-closest-elements) |
 | [0682-baseball-game](https://github.com/Akashone5/Leetcode-Solution/tree/master/0682-baseball-game) |
@@ -403,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [0155-min-stack](https://github.com/Akashone5/Leetcode-Solution/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Akashone5/Leetcode-Solution/tree/master/0225-implement-stack-using-queues) |
 | [0303-range-sum-query-immutable](https://github.com/Akashone5/Leetcode-Solution/tree/master/0303-range-sum-query-immutable) |
+| [0641-design-circular-deque](https://github.com/Akashone5/Leetcode-Solution/tree/master/0641-design-circular-deque) |
 | [0933-number-of-recent-calls](https://github.com/Akashone5/Leetcode-Solution/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Akashone5/Leetcode-Solution/tree/master/1352-product-of-the-last-k-numbers) |
 ## Sorting
@@ -617,6 +619,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [0206-reverse-linked-list](https://github.com/Akashone5/Leetcode-Solution/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Akashone5/Leetcode-Solution/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/Akashone5/Leetcode-Solution/tree/master/0328-odd-even-linked-list) |
+| [0641-design-circular-deque](https://github.com/Akashone5/Leetcode-Solution/tree/master/0641-design-circular-deque) |
 | [0876-middle-of-the-linked-list](https://github.com/Akashone5/Leetcode-Solution/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Akashone5/Leetcode-Solution/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Floyd's Cycle Finding Algorithm
@@ -684,6 +687,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Akashone5/Leetcode-Solution/tree/master/0225-implement-stack-using-queues) |
 | [0239-sliding-window-maximum](https://github.com/Akashone5/Leetcode-Solution/tree/master/0239-sliding-window-maximum) |
+| [0641-design-circular-deque](https://github.com/Akashone5/Leetcode-Solution/tree/master/0641-design-circular-deque) |
 | [0933-number-of-recent-calls](https://github.com/Akashone5/Leetcode-Solution/tree/master/0933-number-of-recent-calls) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Akashone5/Leetcode-Solution/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Akashone5/Leetcode-Solution/tree/master/1700-number-of-students-unable-to-eat-lunch) |
