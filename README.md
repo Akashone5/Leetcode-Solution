@@ -269,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [3174-clear-digits](https://github.com/Akashone5/Leetcode-Solution/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/Akashone5/Leetcode-Solution/tree/master/3360-stone-removal-game) |
 | [3477-fruits-into-baskets-ii](https://github.com/Akashone5/Leetcode-Solution/tree/master/3477-fruits-into-baskets-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Akashone5/Leetcode-Solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/Akashone5/Leetcode-Solution/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3701-compute-alternating-sum](https://github.com/Akashone5/Leetcode-Solution/tree/master/3701-compute-alternating-sum) |
 | [3842-toggle-light-bulbs](https://github.com/Akashone5/Leetcode-Solution/tree/master/3842-toggle-light-bulbs) |
@@ -483,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [2490-circular-sentence](https://github.com/Akashone5/Leetcode-Solution/tree/master/2490-circular-sentence) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Akashone5/Leetcode-Solution/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3174-clear-digits](https://github.com/Akashone5/Leetcode-Solution/tree/master/3174-clear-digits) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Akashone5/Leetcode-Solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Akashone5/Leetcode-Solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Segment Tree
 |  |
@@ -584,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [2000-reverse-prefix-of-word](https://github.com/Akashone5/Leetcode-Solution/tree/master/2000-reverse-prefix-of-word) |
 | [2390-removing-stars-from-a-string](https://github.com/Akashone5/Leetcode-Solution/tree/master/2390-removing-stars-from-a-string) |
 | [3174-clear-digits](https://github.com/Akashone5/Leetcode-Solution/tree/master/3174-clear-digits) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Akashone5/Leetcode-Solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
