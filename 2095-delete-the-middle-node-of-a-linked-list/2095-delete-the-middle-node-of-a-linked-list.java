@@ -13,8 +13,8 @@ class Solution {
         if(head==null||head.next==null) return null;
       ListNode slow=head;
       ListNode fast=head;
-      ListNode temp=new ListNode();
-      temp=head;
+      ListNode temp=head;
+      //temp=head;
       ListNode y=null;
       while(fast!=null&&fast.next!=null){
         y=slow;
