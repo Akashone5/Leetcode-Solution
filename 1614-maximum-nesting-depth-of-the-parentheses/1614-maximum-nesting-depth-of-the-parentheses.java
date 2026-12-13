@@ -10,7 +10,7 @@ class Solution {
         if(s.charAt(i)==')'){
             count--;
         }
-     }   
+     }
      return max;
     }
 }
