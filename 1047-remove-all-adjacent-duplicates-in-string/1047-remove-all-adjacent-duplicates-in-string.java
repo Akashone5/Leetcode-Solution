@@ -1,17 +1,17 @@
 class Solution {
     public String removeDuplicates(String s) {
-     Stack<Character> str=new Stack<>();
-     StringBuilder ss=new StringBuilder();
-      for(int i=0;i<s.length();i++){
-        char y=s.charAt(i);
-      if(!str.empty()&&str.peek()==y){
-        str.pop();
-      }
-      else str.push(y);
-      } 
-for(int i=0;i<str.size();i++){
-    ss.append(str.get(i));
-}
-return ss.toString();
+    Stack<Character> st=new Stack<>();
+    for(int i=0;i<s.length();i++){
+        char ch=s.charAt(i);
+        if(!st.isEmpty()&&st.peek()==ch){
+            st.pop();
+        }
+        else st.push(ch);
+    }
+    StringBuilder sb=new StringBuilder();
+    for(int i=0;i<st.size();i++){
+        sb.append(st.get(i));
+    }
+    return sb.toString();
     }
 }
