@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [3886-sum-of-sortable-integers](https://github.com/Akashone5/Leetcode-Solution/tree/master/3886-sum-of-sortable-integers) |
 | [3903-smallest-stable-index-i](https://github.com/Akashone5/Leetcode-Solution/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Akashone5/Leetcode-Solution/tree/master/3904-smallest-stable-index-ii) |
+| [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Akashone5/Leetcode-Solution/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -341,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [3718-smallest-missing-multiple-of-k](https://github.com/Akashone5/Leetcode-Solution/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3842-toggle-light-bulbs](https://github.com/Akashone5/Leetcode-Solution/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/Akashone5/Leetcode-Solution/tree/master/3866-first-unique-even-element) |
+| [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Akashone5/Leetcode-Solution/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 ## Number Theory
 |  |
 | ------- |
