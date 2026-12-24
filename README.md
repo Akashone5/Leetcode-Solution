@@ -210,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 | [0002-add-two-numbers](https://github.com/Akashone5/Leetcode-Solution/tree/master/0002-add-two-numbers) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Akashone5/Leetcode-Solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Akashone5/Leetcode-Solution/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/Akashone5/Leetcode-Solution/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Akashone5/Leetcode-Solution/tree/master/0326-power-of-three) |
 | [0507-perfect-number](https://github.com/Akashone5/Leetcode-Solution/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Akashone5/Leetcode-Solution/tree/master/0628-maximum-product-of-three-numbers) |
@@ -682,6 +683,7 @@ A collection of LeetCode questions to ace the coding interview by Akash!
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Akashone5/Leetcode-Solution/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/Akashone5/Leetcode-Solution/tree/master/2396-strictly-palindromic-number) |
 ## Bracket Sequences
 |  |
